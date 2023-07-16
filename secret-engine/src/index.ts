@@ -32,7 +32,7 @@ type SecretMatch = {
   Fingerprint: string;
 };
 
-export = async (app: Probot) => {
+export const GithubSecretScanningApp = async (app: Probot) => {
   // connect to DB
   initDatabase()
 
