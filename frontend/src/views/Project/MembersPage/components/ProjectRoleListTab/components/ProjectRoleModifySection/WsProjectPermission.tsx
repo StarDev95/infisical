@@ -18,7 +18,6 @@ type Props = {
 
 enum Permission {
   NoAccess = "no-access",
-  ReadOnly = "read-only",
   FullAccess = "full-acess",
   Custom = "custom"
 }
@@ -92,7 +91,6 @@ export const WsProjectPermission = ({ isNonEditable, setValue, control }: Props)
             onValueChange={handlePermissionChange}
           >
             <SelectItem value={Permission.NoAccess}>No Access</SelectItem>
-            <SelectItem value={Permission.ReadOnly}>Read Only</SelectItem>
             <SelectItem value={Permission.FullAccess}>Full Access</SelectItem>
             <SelectItem value={Permission.Custom}>Custom</SelectItem>
           </Select>
