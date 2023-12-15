@@ -16,7 +16,6 @@ export const registerOrgRoleRouter = async (server: FastifyZodProvider) => {
         slug: z.string().trim(),
         name: z.string().trim(),
         description: z.string().trim().optional(),
-        workspaceId: z.string().trim().optional(),
         permissions: z.any().array()
       }),
       response: {
@@ -62,10 +61,7 @@ export const registerOrgRoleRouter = async (server: FastifyZodProvider) => {
         req.auth.userId,
         req.params.organizationId,
         req.params.roleId,
-        {
-          ...req.body,
-          permissions: req.body.permissions ? JSON.stringify(req.body.permissions) : undefined
-        }
+        req.body
       );
       return { role };
     }
