@@ -12,6 +12,7 @@ import {
   TAuthTokenSessions,
   TAuthTokenSessionsInsert,
   TAuthTokenSessionsUpdate,
+  TAuthTokensInsert,
   TAuthTokensUpdate,
   TBackupPrivateKey,
   TBackupPrivateKeyInsert,
@@ -271,11 +272,6 @@ declare module "knex/types/tables" {
       TSecretImports,
       TSecretImportsInsert,
       TSecretImportsUpdate
-    >;
-    [TableName.SecretSnapshot]: Knex.CompositeTableType<
-      TSecretSnapshots,
-      TSecretSnapshotsInsert,
-      TSecretSnapshotsUpdate
     >;
     [TableName.Integration]: Knex.CompositeTableType<
       TIntegrations,
