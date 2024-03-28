@@ -375,7 +375,7 @@ const SpecificPrivilegeSecretForm = ({ privilege }: { privilege: TProjectUserPri
                     type="submit"
                   >
                     {privilegeForm.formState.isSubmitting ? (
-                      <Spinner size="sm" />
+                      <Spinner size="xs" className="m-0 text-slate-500 w-3 h-3" />
                     ) : (
                       <FontAwesomeIcon icon={faSave} />
                     )}
@@ -460,7 +460,7 @@ export const SpecificPrivilegeSection = ({ membershipId }: Props) => {
 
   return (
     <div className="mt-6 border-t border-t-gray-700 pt-6">
-      <div className="text-lg font-medium flex items-center space-x-2">
+      <div className="flex items-center space-x-2 text-lg font-medium">
         Additional Privileges
         {isLoading && <Spinner size="xs" />}
       </div>
